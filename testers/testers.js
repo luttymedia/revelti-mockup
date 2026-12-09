@@ -145,6 +145,15 @@
   name.value = localStorage.getItem('revelti_testing_name') || '';
   general.value = saved.general || '';
   name.addEventListener('input', () => localStorage.setItem('revelti_testing_name', name.value));
+  // Clicking the chosen answer again clears it. (At this point a new choice is not saved yet, so
+  // only a second click matches.)
+  form.addEventListener('click', (event) => {
+    const radio = event.target;
+    if (radio.type !== 'radio' || saved[radio.name] !== radio.value) return;
+    radio.checked = false;
+    delete saved[radio.name];
+    localStorage.setItem(key, JSON.stringify(saved));
+  });
   form.addEventListener('input', () => {
     for (const [field, value] of new FormData(form)) saved[field] = value;
     localStorage.setItem(key, JSON.stringify(saved));
