@@ -3514,10 +3514,28 @@
         background: rgba(249, 115, 22, 0.05) !important;
       }
     }
+    .ico { fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; flex-shrink: 0; }
+    .picker-icon { color: #ffffff; }
   </style>
 </head>
 
 <body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<symbol id="i-ticket" viewBox="0 0 24 24"><path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"/><path d="M13 5v2M13 11v2M13 17v2"/></symbol>
+<symbol id="i-calendar" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+<symbol id="i-camera" viewBox="0 0 24 24"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></symbol>
+<symbol id="i-megaphone" viewBox="0 0 24 24"><path d="m3 11 18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></symbol>
+<symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M18 17V9M13 17V5M8 17v-3"/></symbol>
+<symbol id="i-upload" viewBox="0 0 24 24"><path d="M4 14.9A7 7 0 1 1 15.7 8h1.8a4.5 4.5 0 0 1 2.5 8.2"/><path d="M12 12v9"/><path d="m16 16-4-4-4 4"/></symbol>
+<symbol id="i-unlink" viewBox="0 0 24 24"><path d="m18.84 12.25 1.72-1.71a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="m5.17 11.75-1.71 1.71a5 5 0 0 0 7.07 7.07l1.71-1.71"/><path d="M8 2v3M2 8h3M16 19v3M19 16h3"/></symbol>
+<symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></symbol>
+<symbol id="i-grid" viewBox="0 0 24 24"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></symbol>
+<symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+<symbol id="i-image" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.1-3.1a2 2 0 0 0-2.8 0L6 21"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></symbol>
+<symbol id="i-file" viewBox="0 0 24 24"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/></symbol>
+</defs></svg>
 
   <!-- CUSTOM CURSOR -->
   <div id="cursor"></div>
@@ -3646,7 +3664,7 @@
             <!-- Card 1: Organizer -->
             <div class="picker-card org-card" onclick="scrollToSection('organizer-section')">
               <div>
-                <div class="picker-icon">🎪</div>
+                <div class="picker-icon"><svg class="ico" width="20" height="20" aria-hidden="true"><use href="#i-calendar"/></svg></div>
                 <span class="picker-tag" data-i18n="hero.org_tag">Organizer</span>
                 <h3 class="picker-card-title" data-i18n="hero.org_card_title">Run the Show</h3>
                 <p class="picker-card-desc" data-i18n-html="hero.org_card_desc"><span class="highlight-org">Ticketing</span>, <span class="highlight-org">audience email</span>, <span class="highlight-org">collaborator management</span>, <span class="highlight-org">stats</span> and <span class="highlight-org">event galleries</span> in one
@@ -3658,7 +3676,7 @@
             <!-- Card 2: Creative -->
             <div class="picker-card cre-card" onclick="scrollToSection('creative-section')">
               <div>
-                <div class="picker-icon">📷</div>
+                <div class="picker-icon"><svg class="ico" width="20" height="20" aria-hidden="true"><use href="#i-camera"/></svg></div>
                 <span class="picker-tag" data-i18n="hero.cre_tag">Creative</span>
                 <h3 class="picker-card-title" data-i18n="hero.cre_card_title">Own the Spotlight</h3>
                 <p class="picker-card-desc" data-i18n-html="hero.cre_card_desc">No more WeTransfer links. <span class="highlight-cre">Cloud storage</span>, <span class="highlight-cre">seamless delivery</span> and <span class="highlight-cre">automatic portfolio building</span> with <span class="highlight-cre">customized galleries</span>.</p>
@@ -3669,7 +3687,7 @@
             <!-- Card 3: Attendee -->
             <div class="picker-card att-card" onclick="scrollToSection('attendee-section')">
               <div>
-                <div class="picker-icon">🎉</div>
+                <div class="picker-icon"><svg class="ico" width="20" height="20" aria-hidden="true"><use href="#i-ticket"/></svg></div>
                 <span class="picker-tag" data-i18n="hero.att_tag">Attendee</span>
                 <h3 class="picker-card-title" data-i18n="hero.att_card_title">Relive the Night</h3>
                 <p class="picker-card-desc" data-i18n-html="hero.att_card_desc"><span class="highlight-att">Buy tickets</span>, access event schedules, <span class="highlight-att">see who's going</span>, and get direct photo
@@ -3696,16 +3714,16 @@
         </p>
         <ul class="pain-list">
           <li class="pain-item reveal reveal-delay-3">
-            <div class="pain-icon">🎪</div>
+            <div class="pain-icon"><svg class="ico" width="16" height="16" aria-hidden="true"><use href="#i-calendar"/></svg></div>
             <div data-i18n-html="problem.pain_org"><strong>Organizers:</strong> Juggling separate <span class="highlight-org">ticket pages</span>, <span class="highlight-org">group messages</span>, and <span class="highlight-org">spreadsheets</span>.</div>
           </li>
           <li class="pain-item reveal reveal-delay-4">
-            <div class="pain-icon">📷</div>
+            <div class="pain-icon"><svg class="ico" width="16" height="16" aria-hidden="true"><use href="#i-camera"/></svg></div>
             <div data-i18n-html="problem.pain_cre"><strong>Creatives:</strong> Chasing organizers, paying for <span class="highlight-cre">expiring folder links</span>, <span class="highlight-cre">losing exposure</span>.
             </div>
           </li>
           <li class="pain-item reveal reveal-delay-5">
-            <div class="pain-icon">🎉</div>
+            <div class="pain-icon"><svg class="ico" width="16" height="16" aria-hidden="true"><use href="#i-ticket"/></svg></div>
             <div data-i18n-html="problem.pain_att"><strong>Attendees:</strong> <span class="highlight-att">Lost ticket emails</span>, missing event info, and <span class="highlight-att">hunting for photos</span> afterwards.
             </div>
           </li>
@@ -3765,7 +3783,7 @@
           <ul class="feature-list" style="margin-bottom: 0;">
             <li class="feature-item org-feat org-feat-active" id="org-feat-0"
               onclick="goToOrgSlide(0, true); openMobileMockupModal('organizer', 0)">
-              <div class="fi-icon org">🎫</div>
+              <div class="fi-icon org"><svg class="ico" width="16" height="16" aria-hidden="true"><use href="#i-ticket"/></svg></div>
               <div class="fi-text">
                 <strong data-i18n="organizer.feat1_title">Effortless ticketing &amp; sales</strong>
                 <span data-i18n-html="organizer.feat1_desc">Set up your event, <span class="highlight-org">manage ticket tiers</span>, and <span class="highlight-org">track sales live</span>. No spreadsheets. It just
@@ -3774,7 +3792,7 @@
             </li>
             <li class="feature-item org-feat" id="org-feat-1"
               onclick="goToOrgSlide(1, true); openMobileMockupModal('organizer', 1)">
-              <div class="fi-icon org">📢</div>
+              <div class="fi-icon org"><svg class="ico" width="16" height="16" aria-hidden="true"><use href="#i-megaphone"/></svg></div>
               <div class="fi-text">
                 <strong data-i18n="organizer.feat2_title">Direct audience connection</strong>
                 <span data-i18n-html="organizer.feat2_desc">Keep your crowd <span class="highlight-org">in the loop</span> before, during, and after the event - all from <span class="highlight-org">one dashboard</span>.</span>
@@ -3782,7 +3800,7 @@
             </li>
             <li class="feature-item org-feat" id="org-feat-2"
               onclick="goToOrgSlide(2, true); openMobileMockupModal('organizer', 2)">
-              <div class="fi-icon org">📸</div>
+              <div class="fi-icon org"><svg class="ico" width="16" height="16" aria-hidden="true"><use href="#i-camera"/></svg></div>
               <div class="fi-text">
                 <strong data-i18n="organizer.feat3_title">Your media team, synced</strong>
                 <span data-i18n-html="organizer.feat3_desc">Connect directly with your photographers. Their work goes <span class="highlight-org">straight into the official event gallery</span>.
@@ -3791,7 +3809,7 @@
             </li>
             <li class="feature-item org-feat" id="org-feat-3"
               onclick="goToOrgSlide(3, true); openMobileMockupModal('organizer', 3)">
-              <div class="fi-icon org">📈</div>
+              <div class="fi-icon org"><svg class="ico" width="16" height="16" aria-hidden="true"><use href="#i-chart"/></svg></div>
               <div class="fi-text">
                 <strong data-i18n="organizer.feat4_title">Know exactly how you did</strong>
                 <span data-i18n-html="organizer.feat4_desc">Beautiful, easy-to-read <span class="highlight-org">stats</span> on everything from ticket sales to <span class="highlight-org">post-event engagement</span>. Know your
@@ -3871,7 +3889,7 @@
           <ul class="feature-list" style="margin-bottom: 0;">
             <li class="feature-item cr-feat cr-feat-active" id="cr-feat-0"
               onclick="goToCrSlide(0, true); openMobileMockupModal('creative', 0)" style="cursor: pointer;">
-              <div class="fi-icon creative">💾</div>
+              <div class="fi-icon creative"><svg class="ico" width="16" height="16" aria-hidden="true"><use href="#i-upload"/></svg></div>
               <div class="fi-text">
                 <strong data-i18n="creative.feat1_title">Storage meets presentation</strong>
                 <span data-i18n-html="creative.feat1_desc">Your workspace and your gallery in one place. <span class="highlight-cre">Upload your media files</span>, <span class="highlight-cre">export polished albums</span> — all in
@@ -3881,7 +3899,7 @@
             </li>
             <li class="feature-item cr-feat" id="cr-feat-1"
               onclick="goToCrSlide(1, true); openMobileMockupModal('creative', 1)" style="cursor: pointer;">
-              <div class="fi-icon creative">🚫</div>
+              <div class="fi-icon creative"><svg class="ico" width="16" height="16" aria-hidden="true"><use href="#i-unlink"/></svg></div>
               <div class="fi-text">
                 <strong data-i18n="creative.feat2_title">No more transfer links</strong>
                 <span data-i18n-html="creative.feat2_desc">Deliver media directly to the official event. <span class="highlight-cre">No expiring links</span>, <span class="highlight-cre">no lost folders</span>, no messy
@@ -3890,7 +3908,7 @@
             </li>
             <li class="feature-item cr-feat" id="cr-feat-2"
               onclick="goToCrSlide(2, true); openMobileMockupModal('creative', 2)" style="cursor: pointer;">
-              <div class="fi-icon creative">👁️</div>
+              <div class="fi-icon creative"><svg class="ico" width="16" height="16" aria-hidden="true"><use href="#i-eye"/></svg></div>
               <div class="fi-text">
                 <strong data-i18n="creative.feat3_title">Automatic exposure</strong>
                 <span data-i18n-html="creative.feat3_desc">Every attendee looking for their photos sees <span class="highlight-cre">your profile</span> and <span class="highlight-cre">your art</span>. Thousands of organic
@@ -3899,7 +3917,7 @@
             </li>
             <li class="feature-item cr-feat" id="cr-feat-3"
               onclick="goToCrSlide(3, true); openMobileMockupModal('creative', 3)" style="cursor: pointer;">
-              <div class="fi-icon creative">✨</div>
+              <div class="fi-icon creative"><svg class="ico" width="16" height="16" aria-hidden="true"><use href="#i-grid"/></svg></div>
               <div class="fi-text">
                 <strong data-i18n="creative.feat4_title">A portfolio that does you justice</strong>
                 <span data-i18n-html="creative.feat4_desc">A stunning <span class="highlight-cre">public profile</span> to send to every future client — <span class="highlight-cre">built automatically</span> from the events you
@@ -3939,7 +3957,7 @@
           <ul class="feature-list" style="margin-bottom: 0;">
             <li class="feature-item att-feat att-feat-active" id="sim-step-0"
               onclick="goToAttSlide(0, true); openMobileMockupModal('attendee', 0)" style="cursor: pointer;">
-              <div class="fi-icon att">🎫</div>
+              <div class="fi-icon att"><svg class="ico" width="16" height="16" aria-hidden="true"><use href="#i-ticket"/></svg></div>
               <div class="fi-text">
                 <strong data-i18n="attendee.feat1_title">Buy your ticket and check in</strong>
                 <span data-i18n-html="attendee.feat1_desc">Find your favorite dance events, <span class="highlight-att">purchase tickets securely</span>, and instantly get your <span class="highlight-att">entry QR code</span>
@@ -3948,7 +3966,7 @@
             </li>
             <li class="feature-item att-feat" id="sim-step-1"
               onclick="goToAttSlide(1, true); openMobileMockupModal('attendee', 1)" style="cursor: pointer;">
-              <div class="fi-icon att">📢</div>
+              <div class="fi-icon att"><svg class="ico" width="16" height="16" aria-hidden="true"><use href="#i-calendar"/></svg></div>
               <div class="fi-text">
                 <strong data-i18n="attendee.feat2_title">See the event schedule</strong>
                 <span data-i18n-html="attendee.feat2_desc">Access up-to-date <span class="highlight-att">timetables</span>, FAQ, and <span class="highlight-att">live announcements</span> from the organizers so you never miss a
@@ -3957,7 +3975,7 @@
             </li>
             <li class="feature-item att-feat" id="sim-step-2"
               onclick="goToAttSlide(2, true); openMobileMockupModal('attendee', 2)" style="cursor: pointer;">
-              <div class="fi-icon att">👥</div>
+              <div class="fi-icon att"><svg class="ico" width="16" height="16" aria-hidden="true"><use href="#i-users"/></svg></div>
               <div class="fi-text">
                 <strong data-i18n="attendee.feat3_title">Meet your friends</strong>
                 <span data-i18n-html="attendee.feat3_desc">Connect with your <span class="highlight-att">dance community</span> and see exactly <span class="highlight-att">who else is going</span> before you even buy your
@@ -3966,7 +3984,7 @@
             </li>
             <li class="feature-item att-feat" id="sim-step-3"
               onclick="goToAttSlide(3, true); openMobileMockupModal('attendee', 3)" style="cursor: pointer;">
-              <div class="fi-icon att">📸</div>
+              <div class="fi-icon att"><svg class="ico" width="16" height="16" aria-hidden="true"><use href="#i-image"/></svg></div>
               <div class="fi-text">
                 <strong data-i18n="attendee.feat4_title">Get your photos &amp; videos fast</strong>
                 <span data-i18n-html="attendee.feat4_desc">No more hunting down expired links and social media. The moment the party gallery is uploaded,
@@ -4085,13 +4103,13 @@
         <!-- Role selector toggle -->
         <div class="waitlist-role-selector" id="waitlist-role-selector">
           <button type="button" class="role-btn org" onclick="setWaitlistRole('organizer')">
-            <span>🎪</span> <span data-i18n="waitlist.role_org">Organizer</span>
+            <svg class="ico" width="18" height="18" aria-hidden="true"><use href="#i-calendar"/></svg> <span data-i18n="waitlist.role_org">Organizer</span>
           </button>
           <button type="button" class="role-btn cre" onclick="setWaitlistRole('creative')">
-            <span>📷</span> <span data-i18n="waitlist.role_cre">Creative</span>
+            <svg class="ico" width="18" height="18" aria-hidden="true"><use href="#i-camera"/></svg> <span data-i18n="waitlist.role_cre">Creative</span>
           </button>
           <button type="button" class="role-btn att" onclick="setWaitlistRole('attendee')">
-            <span>🎉</span> <span data-i18n="waitlist.role_att">Attendee</span>
+            <svg class="ico" width="18" height="18" aria-hidden="true"><use href="#i-ticket"/></svg> <span data-i18n="waitlist.role_att">Attendee</span>
           </button>
         </div>
 
@@ -4171,7 +4189,7 @@
   <!-- SUCCESS MODAL -->
   <div class="modal-overlay" id="success-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
     <div class="modal-card">
-      <div class="modal-icon">🎉</div>
+      <div class="modal-icon"><svg class="ico" width="32" height="32" aria-hidden="true"><use href="#i-check"/></svg></div>
       <div class="modal-title" id="modal-title" data-i18n="modal.success_title">You're on the list!</div>
       <div class="modal-body" id="modal-body" data-i18n-html="modal.success_body">
         You just locked in your spot as an <strong id="modal-role-label">Organizer</strong>.<br>
@@ -4187,7 +4205,7 @@
   <div class="modal-overlay" id="terms-modal" role="dialog" aria-modal="true" aria-labelledby="terms-modal-title">
     <div class="modal-card terms-modal-card">
       <button type="button" class="modal-dismiss-x" onclick="closeTermsModal()" aria-label="Close modal">✕</button>
-      <div class="modal-icon">📋</div>
+      <div class="modal-icon"><svg class="ico" width="32" height="32" aria-hidden="true"><use href="#i-file"/></svg></div>
       <div class="modal-title terms-modal-title" id="terms-modal-title" data-i18n="waitlist.terms_modal_title">Basic Information Clause - Revelti Waitlist Form</div>
       <div class="modal-body terms-modal-body" id="terms-modal-body" data-i18n-html="waitlist.terms_modal_body">
         <p><strong>DATA CONTROLLER:</strong> LUCIANO MOREIRA ALVES DA SILVA</p>
