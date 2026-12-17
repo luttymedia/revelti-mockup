@@ -1,8 +1,8 @@
 ---
 title: "Salsa y bachata en Barcelona: cómo funciona el baile social"
 description: "Guía de las noches de salsa y bachata en Barcelona: qué tipos de locales hay, a qué hora empiezan, los principales festivales y qué comprobar antes de ir."
-pubDate: "2026-12-17"
-updatedDate: "2026-12-17"
+pubDate: "2026-12-13"
+updatedDate: "2026-12-13"
 slug: "salsa-bachata-barcelona-baile-social"
 categories: ["Asistentes", "Guías"]
 tags: ["barcelona", "salsa", "bachata", "baile-social", "viajes"]

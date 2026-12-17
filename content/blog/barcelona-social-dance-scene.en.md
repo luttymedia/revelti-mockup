@@ -1,8 +1,8 @@
 ---
 title: "Salsa and bachata in Barcelona: how the social dance scene works"
 description: "A guide to Barcelona's salsa and bachata nights: the kinds of venues, when things start, the main festivals and how to check before you go."
-pubDate: "2026-12-17"
-updatedDate: "2026-12-17"
+pubDate: "2026-12-13"
+updatedDate: "2026-12-13"
 slug: "salsa-bachata-barcelona-social-dance-scene"
 categories: ["Attendees", "Guides"]
 tags: ["barcelona", "salsa", "bachata", "social-dancing", "travel"]

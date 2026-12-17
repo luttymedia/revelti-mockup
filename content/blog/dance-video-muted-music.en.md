@@ -1,8 +1,8 @@
 ---
 title: "Why your dance video gets muted, and what you can do about it"
 description: "How automatic music claims work on YouTube, Instagram and TikTok, what to try when a dance video is muted or blocked, and what to agree before filming."
-pubDate: "2026-12-10"
-updatedDate: "2026-12-10"
+pubDate: "2026-12-06"
+updatedDate: "2026-12-06"
 slug: "why-is-my-dance-video-muted"
 categories: ["Creatives", "Guides"]
 tags: ["dance-videography", "music-copyright", "videographers", "social-media", "social-dancing"]

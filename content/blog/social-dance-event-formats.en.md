@@ -1,8 +1,8 @@
 ---
 title: "Congress, festival, marathon or exchange? Social dance event formats explained"
 description: "What happens at a dance congress, festival, tango marathon, encuentro, Lindy exchange or WCS convention, and how to tell them apart when names mislead."
-pubDate: "2026-11-25"
-updatedDate: "2026-11-25"
+pubDate: "2026-11-22"
+updatedDate: "2026-11-22"
 slug: "social-dance-event-formats-explained"
 categories: ["Dance Events", "Guides"]
 tags: ["event-formats", "dance-congress", "dance-festival", "tango-marathon", "encuentro", "lindy-exchange", "west-coast-swing", "organizers"]

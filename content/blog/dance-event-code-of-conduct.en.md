@@ -1,8 +1,8 @@
 ---
 title: "How to write a code of conduct for a dance event, and act on it"
 description: "What to put in a dance event code of conduct, how people can report, how your team should respond and what Spain's purple points can teach organizers."
-pubDate: "2026-12-03"
-updatedDate: "2026-12-03"
+pubDate: "2026-11-29"
+updatedDate: "2026-11-29"
 slug: "dance-event-code-of-conduct"
 categories: ["Organizers", "Guides"]
 tags: ["code-of-conduct", "safer-spaces", "consent", "dance-events", "organizers", "punto-violeta"]

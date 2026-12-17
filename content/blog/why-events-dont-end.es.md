@@ -1,8 +1,8 @@
 ---
 title: "Por qué el evento no termina cuando la música se para"
 description: "Organizadores, creativos y asistentes ponen toda su energía en un fin de semana, pero el lunes el impulso desaparece. Así es como las galerías conectadas cambian las reglas."
-pubDate: "2026-11-18"
-updatedDate: "2026-11-18"
+pubDate: "2026-11-19"
+updatedDate: "2026-11-19"
 slug: "por-que-los-eventos-no-terminan"
 categories: ["Organizadores", "Cultura de Eventos"]
 tags: ["comunidad", "galerias", "entradas", "creativos"]

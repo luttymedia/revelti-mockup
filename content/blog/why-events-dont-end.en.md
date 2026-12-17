@@ -1,8 +1,8 @@
 ---
 title: "Why the Event Doesn't End When the Music Stops"
 description: "Organizers, creatives, and attendees pour energy into a single weekend, only to lose momentum Monday morning. Here is how connected event galleries change the game."
-pubDate: "2026-11-18"
-updatedDate: "2026-11-18"
+pubDate: "2026-11-19"
+updatedDate: "2026-11-19"
 slug: "why-events-dont-end"
 categories: ["Organizers", "Event Culture"]
 tags: ["community", "event-galleries", "ticketing", "creatives"]

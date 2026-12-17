@@ -1,8 +1,8 @@
 ---
 title: "Congreso, festival, maratón, encuentro o exchange: tipos de eventos de baile"
 description: "Qué pasa en un congreso, un social, una maratón de tango, un encuentro milonguero o un exchange de swing, y cómo distinguirlos cuando el nombre engaña."
-pubDate: "2026-11-25"
-updatedDate: "2026-11-25"
+pubDate: "2026-11-22"
+updatedDate: "2026-11-22"
 slug: "tipos-de-eventos-de-baile-congreso-festival-maraton-encuentro"
 categories: ["Eventos de baile", "Guías"]
 tags: ["tipos-de-eventos", "congreso-de-baile", "festival-de-baile", "social", "maraton-de-tango", "encuentro-milonguero", "exchange", "west-coast-swing", "organizadores"]

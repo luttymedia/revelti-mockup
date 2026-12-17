@@ -1,8 +1,8 @@
 ---
 title: "Código de conducta y punto violeta en eventos de baile: cómo organizarlo"
 description: "Qué incluir en el código de conducta de un social o festival de baile, cómo recibir avisos, cómo actuar y qué aporta un punto violeta."
-pubDate: "2026-12-03"
-updatedDate: "2026-12-03"
+pubDate: "2026-11-29"
+updatedDate: "2026-11-29"
 slug: "codigo-de-conducta-y-punto-violeta-en-eventos-de-baile"
 categories: ["Organizadores", "Guías"]
 tags: ["codigo-de-conducta", "punto-violeta", "espacios-seguros", "consentimiento", "eventos-de-baile", "organizadores"]

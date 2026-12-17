@@ -1,8 +1,8 @@
 ---
 title: "Por qué silencian tus vídeos de baile y qué puedes hacer"
 description: "Cómo funcionan las reclamaciones de música en YouTube, Instagram y TikTok, qué probar si te silencian un vídeo de baile y qué acordar antes de grabar."
-pubDate: "2026-12-10"
-updatedDate: "2026-12-10"
+pubDate: "2026-12-06"
+updatedDate: "2026-12-06"
 slug: "por-que-silencian-tus-videos-de-baile"
 categories: ["Creativos", "Guías"]
 tags: ["video-de-baile", "derechos-de-autor", "videografos", "redes-sociales", "baile-social"]
