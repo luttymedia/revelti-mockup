@@ -69,11 +69,11 @@ Last reviewed: 17 December 2026.
 
 ## Sources
 
-- Swing Fest Málaga, "Levels" page (2026 edition, 22 to 25 October), swingfestmalaga.webador.es/niveles-levels.
-- Lindyfest, "Track Classes" page, lindyfest.org/track-classes.
-- ImPulsTanz, "Workshops levels" page, impulstanz.com/en/service/workshops-levels.
-- Salsa Vida, "Your First Latin Dance Festival: What to Expect, How to Prepare, and What to Pack", salsavida.com/articles/first-latin-dance-festival.
+* Swing Fest Málaga, ["Levels"](https://swingfestmalaga.webador.es/niveles-levels) (2026 edition, 22 to 25 October)
+* Lindyfest, ["Track Classes"](https://www.lindyfest.org/track-classes)
+* ImPulsTanz, ["Workshops levels"](https://www.impulstanz.com/en/service/workshops-levels/)
+* Salsa Vida, ["Your First Latin Dance Festival: What to Expect, How to Prepare, and What to Pack"](https://salsavida.com/articles/first-latin-dance-festival/)
 
-Photos:
+**Photos**
 
-- Featured image: "Scorpio Queen Dance Workshop at the 2026 Montreux Jazz Festival 07", by Quejaytee, Wikimedia Commons, CC BY-SA 4.0 (commons.wikimedia.org/wiki/File:Scorpio_Queen_Dance_Workshop_at_the_2026_Montreux_Jazz_Festival_07.jpg). A group workshop at a music festival, not a partner dance class.
+* Featured image: Quejaytee, ["Scorpio Queen Dance Workshop at the 2026 Montreux Jazz Festival 07"](https://commons.wikimedia.org/wiki/File:Scorpio_Queen_Dance_Workshop_at_the_2026_Montreux_Jazz_Festival_07.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via Wikimedia Commons. A group workshop at a music festival, not a partner dance class.

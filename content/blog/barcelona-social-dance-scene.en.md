@@ -65,11 +65,11 @@ Last reviewed: 17 December 2026.
 
 ## Sources
 
-- SalsaVida, "Baile y eventos de salsa y bachata en Barcelona (2026-2027)", salsavida.com/es/guides/spain/catalunya/barcelona/barcelona-city.
-- SalsaVida, "Timbeando & Mambo Festival 2027", salsavida.com/event/spain/catalunya/lloret-de-mar/timbeando-festival/.
-- Seven Dance (Dio Club), sevendance.com/es.
-- Antilla Escuela de Baile, antillaescueladesalsa.com.
+* SalsaVida, ["Baile y eventos de salsa y bachata en Barcelona (2026-2027)"](https://www.salsavida.com/es/guides/spain/catalunya/barcelona/barcelona-city/)
+* SalsaVida, ["Timbeando & Mambo Festival 2027"](https://salsavida.com/event/spain/catalunya/lloret-de-mar/timbeando-festival/)
+* [Seven Dance (Dio Club)](https://www.sevendance.com/es/)
+* [Antilla Escuela de Baile](https://antillaescueladesalsa.com/)
 
-Photos:
+**Photos**
 
-- Featured image: "Salsa dancers", by John Seb Barber, Flickr, CC BY 2.0 (flickr.com/photos/69875617@N00/7492007354). Taken in a Barcelona club in 2011, so it shows the atmosphere, not a current venue.
+* Featured image: John Seb Barber, ["Salsa dancers"](https://www.flickr.com/photos/69875617@N00/7492007354), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), via Flickr. Taken in a Barcelona club in 2011, so it shows the atmosphere, not a current venue.
