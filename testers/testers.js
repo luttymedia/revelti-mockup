@@ -120,6 +120,7 @@
     const id = `${number}-${task.id}`;
     const card = el('section', { className: task.first ? 'card first' : 'card' });
     card.append(el('h2', { textContent: task.first ? UI.before : `${UI.task} ${++step}` }), el('p', { textContent: t(task.text) }));
+    if (task.steps) card.append(el('ol', {}, ...task.steps.map((item) => el('li', { textContent: t(item) }))));
     if (task.expect) card.append(el('p', { className: 'expect', textContent: t(task.expect) }));
     const choices = el('div', { className: 'choices' });
     for (const [value, label] of [['ok', 'OK'], ['ko', 'KO'], ['skip', UI.skip]]) {
@@ -168,7 +169,7 @@
     const answers = set.tasks
       .map((task) => ({
         id: task.id,
-        task: task.text.en,
+        task: task.steps ? `${task.text.en} ${task.steps.map((item, i) => `${i + 1}) ${item.en}`).join(' ')}` : task.text.en,
         result: saved[`${number}-${task.id}`] || '',
         notes: (saved[`${number}-${task.id}-note`] || '').trim(),
       }));

@@ -12,7 +12,8 @@ nav a { padding: 8px 14px; border: 1px solid var(--border); border-radius: 999px
 nav a[aria-current] { background: var(--blue); border-color: var(--blue); color: #fff; }
 .card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 16px; margin: 12px 0; }
 .card h2 { font-size: 17px; color: var(--blue); margin-bottom: 6px; }
-.card ul { padding-left: 20px; }
+.card ul, .card ol { padding-left: 20px; }
+.card ol { margin-top: 6px; }
 .expect { color: var(--muted); font-size: 14px; margin-top: 6px; }
 .first { border-color: var(--orange); border-width: 2px; }
 .field { display: block; font-weight: 700; margin: 16px 0 4px; }
