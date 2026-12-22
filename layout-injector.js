@@ -153,10 +153,55 @@ document.addEventListener("DOMContentLoaded", async () => {
         // Initialize tooltips engine
         initTooltip();
 
+        // Inject Revelti AI Assistant widget on dashboard pages
+        initReveltiAssistantWidget(role);
+
     } catch (e) {
         console.error("Layout Injector Error:", e);
     }
 });
+
+function initReveltiAssistantWidget(role) {
+    if (document.querySelector('script[data-revelti-bot-widget="1"]')) return;
+    const roleKey = (role || 'organizer').toLowerCase();
+    const roleName = roleKey.charAt(0).toUpperCase() + roleKey.slice(1);
+    const ROLE_THEMES = {
+        attendee:   { primary: '#f58220', accent: '#d97014' },
+        organizer:  { primary: '#213c63', accent: '#1a3050' },
+        creative:   { primary: '#6b21a8', accent: '#581c87' },
+        promoter:   { primary: '#1f2937', accent: '#374151' },
+        superadmin: { primary: '#881337', accent: '#be123c' }
+    };
+    const ROLE_PROMPTS = {
+        organizer:  'Create an Event::How do I create and publish a new event?|Capacity Pools::How do Capacity Pools work?|Invite a Promoter::How do I invite a promoter to my event?',
+        creative:   'Upload & Galleries::How do I upload event media and manage galleries?|Studio Workspace::What can I do in the Creative Studio Workspace?|Storage & Revenue::How do I track my storage and revenue?',
+        promoter:   'Referral Links::How do promoter referral links and commissions work?|Track Sales::How can I track my promoter performance and sales?',
+        superadmin: 'Platform Overview::What can I manage from the Super Admin dashboard?'
+    };
+    const theme = ROLE_THEMES[roleKey] || ROLE_THEMES.organizer;
+    const quickPrompts = ROLE_PROMPTS[roleKey] || '';
+
+    if (!window.currentUser) {
+        window.currentUser = {
+            id: `revelti-${roleKey}`,
+            role: roleKey.toUpperCase(),
+            name: roleName
+        };
+    }
+    const s = document.createElement('script');
+    s.src = 'http://localhost:4100/widget.js';
+    s.setAttribute('data-revelti-bot-widget', '1');
+    s.setAttribute('data-project', 'revelti');
+    s.setAttribute('data-title', 'Revelti Assistant');
+    s.setAttribute('data-subtitle', 'AI Guide · Voice · Files');
+    s.setAttribute('data-primary-color', theme.primary);
+    s.setAttribute('data-accent-color', theme.accent);
+    s.setAttribute('data-lang', 'auto');
+    if (quickPrompts) {
+        s.setAttribute('data-quick-prompts', quickPrompts);
+    }
+    document.body.appendChild(s);
+}
 
 function initTooltip() {
     let tooltipEl = document.getElementById('revelti-tooltip');

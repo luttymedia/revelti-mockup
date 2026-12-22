@@ -556,4 +556,26 @@ document.addEventListener("DOMContentLoaded", function () {
     if (document.getElementById('profile')) {
         initializeMediaTabListeners();
     }
+
+    // Inject Revelti AI Assistant widget on all Attendee / App pages (excluding landing page & role pages handled by layout-injector)
+    const p = (window.location.pathname || '').toLowerCase();
+    const isLanding = p === '/' || p.endsWith('/index.html') || p === 'index.html';
+    const hasLayoutRole = Boolean(document.body && document.body.getAttribute('data-role'));
+    if (!isLanding && !hasLayoutRole && !document.querySelector('script[data-revelti-bot-widget="1"]')) {
+        if (!window.currentUser) {
+            window.currentUser = { id: 'revelti-attendee', role: 'ATTENDEE', name: 'Attendee' };
+        }
+        const s = document.createElement('script');
+        s.src = 'http://localhost:4100/widget.js';
+        s.setAttribute('data-revelti-bot-widget', '1');
+        s.setAttribute('data-project', 'revelti');
+        s.setAttribute('data-owner-key', 'revelti-attendee');
+        s.setAttribute('data-title', 'Revelti Assistant');
+        s.setAttribute('data-subtitle', 'AI Guide · Voice · Files');
+        s.setAttribute('data-primary-color', '#f58220');
+        s.setAttribute('data-accent-color', '#d97014');
+        s.setAttribute('data-lang', 'auto');
+        s.setAttribute('data-quick-prompts', 'My Tickets::How do tickets and event dashboards work on Revelti?|Event Galleries::How can attendees find event photos and videos?');
+        document.body.appendChild(s);
+    }
 });
