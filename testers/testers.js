@@ -168,7 +168,7 @@
     const id = `${number}-${task.id}`;
     const card = el('section', { className: task.first ? 'card first' : 'card' });
     card.append(el(manySets ? 'h3' : 'h2', { textContent: task.first ? UI.before : `${UI.task} ${++step}` }), el('p', { innerHTML: t(task.text) }));
-    if (task.steps) card.append(el('ol', {}, ...task.steps.map((item) => el('li', { textContent: t(item) }))));
+    if (task.steps) card.append(el('ol', {}, ...task.steps.map((item) => el('li', { innerHTML: t(item) }))));
     if (task.expect) card.append(el('p', { className: 'expect', textContent: t(task.expect) }));
     const choices = el('div', { className: 'choices' });
     for (const [value, label] of [['ok', 'OK'], ['ko', 'KO'], ['skip', UI.skip]]) {
