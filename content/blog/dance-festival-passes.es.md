@@ -1,8 +1,9 @@
 ---
 title: "Full pass, party pass o pase de día: cómo funcionan las entradas de un congreso de baile"
+seoTitle: "Full pass, party pass o pase de día: diferencias"
 description: "Qué suele incluir cada pase en un congreso o festival de salsa, bachata, swing o tango, qué se paga aparte y qué revisar antes de comprar, incluidas las devoluciones."
 pubDate: "2026-11-26"
-updatedDate: "2026-11-26"
+updatedDate: "2026-12-23"
 slug: "entradas-congreso-de-baile-full-pass-party-pass"
 categories: ["Eventos de baile", "Guías"]
 tags: ["pases", "full-pass", "party-pass", "entradas", "congreso-de-baile", "festival-de-baile", "asistentes"]
@@ -59,6 +60,8 @@ Si la descripción del pase no menciona algo, da por hecho que no está incluido
 
 *Taller de salsa durante el Montreux Jazz Festival de 2026. Foto: Quejaytee, CC BY-SA 4.0, vía Wikimedia Commons.*
 
+Si tu pase incluye clases, conviene saber [cómo elegir el nivel de los talleres](/es/blog/elegir-nivel-talleres-festival-de-baile/). Lo que abarca un fin de semana también depende del [tipo de evento](/es/blog/tipos-de-eventos-de-baile-congreso-festival-maraton-encuentro/).
+
 ## El *party pass*: solo las noches
 
 Da acceso al programa de noche sin las clases y cuesta bastante menos. En go&dance, el Elevation Bachata Congress de Belgrado (junio de 2026) anunciaba un Full pass a 135 € y un Party Pass a 85 €.
@@ -88,7 +91,7 @@ En los bailes en pareja hacen falta personas en los dos roles, así que muchas o
 * **Barcelona Tango Marathon** (abril de 2026) descontaba 10 € a cada persona si se inscribía en pareja de líder y follower.
 * **Herräng Dance Camp** pone en lista de espera a quien se inscribe en un curso que no está equilibrado entre líderes y followers, y las parejas que se inscriben juntas se la saltan mientras queden plazas.
 
-Si bailas el rol que escasea (a menudo, el de líder), puede que entres antes. Si bailas el rol más frecuente, inscribirte en pareja puede marcar la diferencia entre tener plaza o quedarte en lista de espera. En nuestra [guía para organizadores](/es/blog/pases-congreso-equilibrio-lideres-followers/) explicamos por qué los eventos funcionan así.
+Si bailas el rol que escasea (a menudo, el de líder), puede que entres antes. Si bailas el rol más frecuente, inscribirte en pareja puede marcar la diferencia entre tener plaza o quedarte en lista de espera.
 
 ## Early bird, precio normal y última hora
 
@@ -101,7 +104,7 @@ Entre el primer y el último precio había 50 € en Copenhague y 30 € en Barc
 
 ## Si organizas eventos
 
-Quien compra compara pases en segundos. Explica qué incluye cada uno, di qué se paga aparte (masterclasses, bootcamps, cenas, paquetes de hotel), publica las fechas de cada subida de precio y pon tus condiciones de devolución y cesión junto al botón de compra. Nuestra guía sobre [cómo estructurar los pases y equilibrar líderes y followers](/es/blog/pases-congreso-equilibrio-lideres-followers/) entra en detalle.
+Quien compra compara pases en segundos. Explica qué incluye cada uno, di qué se paga aparte (masterclasses, bootcamps, cenas, paquetes de hotel), publica las fechas de cada subida de precio y pon tus condiciones de devolución y cesión junto al botón de compra. Si además cuentas con voluntariado, revisa [qué suele preguntar quien cambia turnos por un pase](/es/blog/voluntariado-en-festivales-de-baile/).
 
 ## Si haces fotos o vídeo en eventos
 

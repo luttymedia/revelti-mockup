@@ -1,8 +1,9 @@
 ---
 title: "Salsa and bachata in Barcelona: how the social dance scene works"
+seoTitle: "Salsa and bachata in Barcelona: where to dance"
 description: "A guide to Barcelona's salsa and bachata nights: the kinds of venues, when things start, the main festivals and how to check before you go."
 pubDate: "2026-12-13"
-updatedDate: "2026-12-13"
+updatedDate: "2026-12-23"
 slug: "salsa-bachata-barcelona-social-dance-scene"
 categories: ["Attendees", "Guides"]
 tags: ["barcelona", "salsa", "bachata", "social-dancing", "travel"]
@@ -49,6 +50,8 @@ Barcelona and its region host several larger events through the year:
 
 Dates move from year to year and some listings disagree, so confirm them on the organizer's page.
 
+Before buying, compare [full, party and day passes](/blog/dance-festival-passes-explained/) and check [what kind of event it is](/blog/social-dance-event-formats-explained/).
+
 ## Practical tips
 
 - **Confirm the venue and address.** Older listings of one well-known club put it in the wrong district, so check a current page.
@@ -56,6 +59,8 @@ Dates move from year to year and some listings disagree, so confirm them on the 
 - **Dress for dancing.** Comfortable, breathable clothing works best, with a smart-casual look for evenings.
 - **Arrive for the class if you want it.** When a class comes before the social, it usually starts well before the party does.
 - **Use the organizers' own pages and social accounts** for the final check. Listings can be out of date.
+
+If you take a class, here is [how to choose your level](/blog/choose-workshop-level-dance-festival/).
 
 ## What this guide cannot tell you
 

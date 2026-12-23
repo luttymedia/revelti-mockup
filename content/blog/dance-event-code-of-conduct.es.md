@@ -1,8 +1,9 @@
 ---
 title: "Código de conducta y punto violeta en eventos de baile: cómo organizarlo"
+seoTitle: "Código de conducta y punto violeta en eventos"
 description: "Qué incluir en el código de conducta de un social o festival de baile, cómo recibir avisos, cómo actuar y qué aporta un punto violeta."
 pubDate: "2026-11-29"
-updatedDate: "2026-11-29"
+updatedDate: "2026-12-23"
 slug: "codigo-de-conducta-y-punto-violeta-en-eventos-de-baile"
 categories: ["Organizadores", "Guías"]
 tags: ["codigo-de-conducta", "punto-violeta", "espacios-seguros", "consentimiento", "eventos-de-baile", "organizadores"]
@@ -84,6 +85,8 @@ Las recomendaciones del Ministerio están redactadas para organismos de la Admin
 
 Para un social semanal puede no ser realista un punto con equipo. Aun así, cabe nombrar una persona de referencia cada noche, dejar un cartel en la entrada y acordar con la sala dónde hablar en privado. Si quieres un punto violeta formal, consulta en el ayuntamiento o en el servicio de igualdad de tu comunidad qué se aplica a tu evento.
 
+Las cámaras también cuentan: la guía para [fotografiar baile social](/es/blog/como-fotografiar-baile-social-con-poca-luz/) explica cómo pedir permiso.
+
 ## Que se lea
 
 * Enlázalo desde la página del evento y la inscripción, y pide confirmar la lectura.
@@ -93,6 +96,8 @@ Para un social semanal puede no ser realista un punto con equipo. Aun así, cabe
 * Revísalo después de cada edición.
 
 No hemos encontrado datos sólidos que midan cuánto reducen los incidentes estas normas. Son una parte de la organización, no una garantía.
+
+Si cuentas con voluntariado, incluye el código en [lo que acordáis antes del primer turno](/es/blog/voluntariado-en-festivales-de-baile/).
 
 ## Si asistes o trabajas en el evento
 

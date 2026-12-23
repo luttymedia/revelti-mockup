@@ -1,8 +1,9 @@
 ---
 title: "Salsa y bachata en Barcelona: cómo funciona el baile social"
+seoTitle: "Salsa y bachata en Barcelona: dónde bailar"
 description: "Guía de las noches de salsa y bachata en Barcelona: qué tipos de locales hay, a qué hora empiezan, los principales festivales y qué comprobar antes de ir."
 pubDate: "2026-12-13"
-updatedDate: "2026-12-13"
+updatedDate: "2026-12-23"
 slug: "salsa-bachata-barcelona-baile-social"
 categories: ["Asistentes", "Guías"]
 tags: ["barcelona", "salsa", "bachata", "baile-social", "viajes"]
@@ -49,6 +50,8 @@ Barcelona y su entorno acogen varios eventos grandes a lo largo del año:
 
 Las fechas cambian de un año a otro y algunos listados no coinciden, así que confírmalas en la web de la organización.
 
+Antes de comprar, compara [full pass, party pass y pase de día](/es/blog/entradas-congreso-de-baile-full-pass-party-pass/) y mira [de qué tipo de evento se trata](/es/blog/tipos-de-eventos-de-baile-congreso-festival-maraton-encuentro/).
+
 ## Consejos prácticos
 
 - **Confirma el local y la dirección.** Listados antiguos de una sala muy conocida la sitúan en el barrio equivocado, así que usa una página actual.
@@ -56,6 +59,8 @@ Las fechas cambian de un año a otro y algunos listados no coinciden, así que c
 - **Vístete para bailar.** Lo mejor es ropa cómoda y transpirable, con un estilo smart casual por la noche.
 - **Llega a tiempo si quieres la clase.** Cuando hay clase antes del social, suele empezar bastante antes que la fiesta.
 - **Haz la última comprobación en las páginas y redes de la organización.** Los listados pueden quedarse anticuados.
+
+Si vas a clase, así puedes [elegir tu nivel](/es/blog/elegir-nivel-talleres-festival-de-baile/).
 
 ## Lo que esta guía no puede decirte
 

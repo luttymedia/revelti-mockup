@@ -1,8 +1,9 @@
 ---
 title: "Why the Event Doesn't End When the Music Stops"
+seoTitle: "Why the event does not end when the music stops"
 description: "Organizers, creatives, and attendees pour energy into a single weekend, only to lose momentum Monday morning. Here is how connected event galleries change the game."
 pubDate: "2026-11-19"
-updatedDate: "2026-11-19"
+updatedDate: "2026-12-23"
 slug: "why-events-dont-end"
 categories: ["Organizers", "Event Culture"]
 tags: ["community", "event-galleries", "ticketing", "creatives"]
@@ -36,3 +37,5 @@ When ticketing, audience communication, and official creative galleries live in 
 3. **Organizers keep the community engaged** long after the lights come up, making every future launch easier than the last.
 
 That is why we are building **Revelti**: so the energy of every festival, social, and workshop keeps living long after the last track fades out.
+
+Good galleries start with the pictures: see [how to photograph social dancing](/blog/how-to-photograph-social-dancing/) and [why dance videos get muted](/blog/why-is-my-dance-video-muted/).

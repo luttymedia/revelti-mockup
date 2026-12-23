@@ -1,8 +1,9 @@
 ---
 title: "Cómo fotografiar baile social: poca luz, ritmo y respeto en la pista"
+seoTitle: "Cómo fotografiar baile social con poca luz"
 description: "Ajustes de cámara para salas oscuras, cuándo disparar, qué hacer con el flash y cómo fotografiar un social sin estorbar a quien está bailando."
 pubDate: "2026-12-03"
-updatedDate: "2026-12-03"
+updatedDate: "2026-12-23"
 slug: "como-fotografiar-baile-social-con-poca-luz"
 categories: ["Creativos", "Guías"]
 tags: ["fotografia-de-baile", "baile-social", "poca-luz", "fotografia-de-eventos", "fotografos", "etiqueta-en-la-pista"]
@@ -104,9 +105,13 @@ La imagen de una persona identificable es un dato personal. El Centro Europeo de
 
 Esto no es asesoramiento legal. Lo que se exige depende del evento y del uso que des a las fotos, así que acuérdalo por escrito con la organización. En la práctica: pide permiso antes de un primer plano, deja claro quién eres y ofrece una forma sencilla de solicitar la retirada.
 
+Si también grabas vídeo, conviene saber [por qué silencian los vídeos de baile](/es/blog/por-que-silencian-tus-videos-de-baile/).
+
 ## Si organizas el evento
 
 Entrega un encargo breve por escrito con las normas de imagen que has comunicado al público, los momentos imprescindibles, si se permite el flash, dónde puede colocarse quien fotografía, cómo se señala que alguien no quiere salir, los plazos de entrega y quién atiende las peticiones de retirada. Presenta a esa persona al empezar la noche, para que se sepa a quién acudir.
+
+Incluye las normas de fotografía en el [código de conducta](/es/blog/codigo-de-conducta-y-punto-violeta-en-eventos-de-baile/).
 
 ## Si bailas y no quieres salir
 

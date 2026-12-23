@@ -1,8 +1,9 @@
 ---
 title: "Volunteering at a dance festival: what to ask before swapping shifts for a pass"
+seoTitle: "Volunteering at a dance festival for a free pass"
 description: "What to check before volunteering for a dance festival pass: hours, class access, meals, accidents and why work-for-pass can raise legal questions."
 pubDate: "2026-12-10"
-updatedDate: "2026-12-10"
+updatedDate: "2026-12-23"
 slug: "volunteering-at-a-dance-festival"
 categories: ["Attendees", "Guides"]
 tags: ["dance-festivals", "volunteering", "festival-passes", "social-dancing", "organizers"]
@@ -24,6 +25,8 @@ Offers vary a lot, even within one country. Some are a set number of hours for a
 In Sweden, the Stockholm Blues Fest page for 2026 sought volunteers in exchange for meals, parties and at least half of the classes, and warned that the work could take up to eight hours a day. In England, Bromyard Folk Festival offers stewards a weekend ticket for helping run the event, with duties from the gate to cleaning.
 
 The word "volunteer" tells you little about the workload. Read the terms.
+
+To judge what the pass is worth, compare it with [what full, party and day passes include](/blog/dance-festival-passes-explained/).
 
 ## Questions to ask before you accept
 
@@ -75,9 +78,13 @@ If you plan to offer passes for help, settle these before you publish the call:
 4. **Protect the experience.** Plan shifts so volunteers can still dance, and name a coordinator.
 5. **Compare with hiring.** For some roles, paying is simpler and safer than trading.
 
+Volunteers should also know your [code of conduct and how to report a problem](/blog/dance-event-code-of-conduct/).
+
 ## For dancers: is it worth it?
 
 Count honestly. Compare the price of the pass with the hours you will work and the classes or parties you will miss. If you mainly want to learn, a shift-heavy role may cost you more than it saves. If you want to meet a new scene, it can be a very good weekend.
+
+If classes are part of the deal, see [how to pick the right workshop level](/blog/choose-workshop-level-dance-festival/).
 
 ## Sources
 

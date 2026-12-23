@@ -1,8 +1,9 @@
 ---
 title: "How to photograph social dancing: low light, timing and floor etiquette"
+seoTitle: "How to photograph social dancing in low light"
 description: "Camera settings for dark dance floors, when to press the shutter, flash options and how to shoot socials without getting in the way of dancers."
 pubDate: "2026-12-03"
-updatedDate: "2026-12-03"
+updatedDate: "2026-12-23"
 slug: "how-to-photograph-social-dancing"
 categories: ["Creatives", "Guides"]
 tags: ["dance-photography", "social-dancing", "low-light-photography", "event-photography", "photographers", "photo-etiquette"]
@@ -101,9 +102,13 @@ A good picture still shows an identifiable person. Ireland's Data Protection Com
 
 In practice, ask before close portraits, make your name easy to find, and give people a simple way to request removal.
 
+If you shoot video as well, know [why dance videos get muted](/blog/why-is-my-dance-video-muted/).
+
 ## If you organize the event
 
 A short written brief saves everyone trouble. Include the photo rules you published to attendees, the moments you need (shows, competitions, the busiest social hour), whether flash is allowed, where the photographer may stand, how opt-outs are signaled, delivery dates and who handles removal requests. Introduce the photographer at the start of the night so dancers know who to talk to.
+
+Put your photo rules in the [event code of conduct](/blog/dance-event-code-of-conduct/).
 
 ## If you are the one dancing
 

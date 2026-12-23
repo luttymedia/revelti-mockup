@@ -1,8 +1,9 @@
 ---
 title: "Cómo elegir el nivel de los talleres en un festival de baile"
+seoTitle: "Cómo elegir tu nivel en los talleres de baile"
 description: "¿Principiante, intermedio o avanzado? Cómo definen los festivales los niveles de sus talleres, quién decide el tuyo y cómo elegir una clase que disfrutes."
 pubDate: "2026-12-17"
-updatedDate: "2026-12-17"
+updatedDate: "2026-12-23"
 slug: "elegir-nivel-talleres-festival-de-baile"
 categories: ["Asistentes", "Guías"]
 tags: ["festivales-de-baile", "talleres", "niveles", "principiantes", "baile-social"]
@@ -28,6 +29,8 @@ No hay una respuesta universal, porque el "intermedio" de un festival es el "pri
 **Experiencia según cada taller.** ImPulsTanz, un gran festival de danza contemporánea de Viena, usa cinco etiquetas, de Open a Advanced Plus. Sus niveles indican la experiencia previa que exige cada taller en concreto, así que dos clases "Intermediate" pueden pedir cosas distintas. El festival pide leer con atención la descripción de cada uno.
 
 En todos los casos pasa lo mismo: compárate con la descripción, no con la palabra.
+
+Las etiquetas también cambian según [el tipo de evento](/es/blog/tipos-de-eventos-de-baile-congreso-festival-maraton-encuentro/).
 
 ## Quién decide tu nivel
 
@@ -60,6 +63,8 @@ Cuando la web solo da una etiqueta, un correo corto suele ser más rápido que a
 - ¿Qué clases recomendáis a alguien de mi nivel que es nuevo en este estilo?
 
 Una respuesta clara también te dice cuánto cuidado se ha puesto en el programa.
+
+Antes de pagar, confirma [qué clases cubre tu pase](/es/blog/entradas-congreso-de-baile-full-pass-party-pass/).
 
 ## Una nota sobre las pruebas
 

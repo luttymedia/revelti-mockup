@@ -1,8 +1,9 @@
 ---
 title: "Congress, festival, marathon or exchange? Social dance event formats explained"
+seoTitle: "Dance congress, festival, marathon or exchange?"
 description: "What happens at a dance congress, festival, tango marathon, encuentro, Lindy exchange or WCS convention, and how to tell them apart when names mislead."
 pubDate: "2026-11-22"
-updatedDate: "2026-11-22"
+updatedDate: "2026-12-23"
 slug: "social-dance-event-formats-explained"
 categories: ["Dance Events", "Guides"]
 tags: ["event-formats", "dance-congress", "dance-festival", "tango-marathon", "encuentro", "lindy-exchange", "west-coast-swing", "organizers"]
@@ -143,6 +144,8 @@ The label you choose sets expectations before anyone reads your program:
 
 The events in this guide show several ways to make the rules clear. Copenhagen sold role-specific tickets. Barcelona's tango marathon asked for partner registration, warned that solo followers might be waitlisted, and offered a "Double Role" option for people who both lead and follow. Prague's salsa marathon stated its balance outright. Whatever you choose, say what each pass includes and give the venue address, not just the city.
 
+Whatever the format, publish [a code of conduct your team can act on](/blog/dance-event-code-of-conduct/).
+
 ## If you photograph or film events
 
 The format decides what there is to capture and when:
@@ -154,6 +157,8 @@ The format decides what there is to capture and when:
 
 None of our sources describes photography practice at these events. Our recommendation: read each event's own media or photography policy before you shoot, and ask the organizer whether there is an official media team.
 
+For settings and floor etiquette, read [how to photograph social dancing](/blog/how-to-photograph-social-dancing/).
+
 ## Before you book
 
 * Read the timetable, not just the title. Count the hours of classes and of social dancing.
@@ -164,6 +169,8 @@ None of our sources describes photography practice at these events. Our recommen
 * For an encuentro, make sure you are comfortable with cabeceo. For a WCS convention, check which Jack and Jill divisions you can enter.
 
 *Last reviewed: 25 November 2026. Dates, venues and ticket names change between editions. Always check the organizer's current page.*
+
+Once you know the format, check [what each festival pass includes](/blog/dance-festival-passes-explained/).
 
 ## Sources
 

@@ -1,8 +1,9 @@
 ---
 title: "Congreso, festival, maratón, encuentro o exchange: tipos de eventos de baile"
+seoTitle: "Congreso, festival, maratón o encuentro de baile"
 description: "Qué pasa en un congreso, un social, una maratón de tango, un encuentro milonguero o un exchange de swing, y cómo distinguirlos cuando el nombre engaña."
 pubDate: "2026-11-22"
-updatedDate: "2026-11-22"
+updatedDate: "2026-12-23"
 slug: "tipos-de-eventos-de-baile-congreso-festival-maraton-encuentro"
 categories: ["Eventos de baile", "Guías"]
 tags: ["tipos-de-eventos", "congreso-de-baile", "festival-de-baile", "social", "maraton-de-tango", "encuentro-milonguero", "exchange", "west-coast-swing", "organizadores"]
@@ -136,6 +137,8 @@ El nombre que eliges crea expectativas antes de que nadie lea tu programa:
 
 Los eventos de esta guía muestran varias maneras de dejar claras las condiciones. Copenhague vendía entradas por rol. La Barcelona Tango Marathon pedía inscribirse en pareja, avisaba de que los *followers* sin pareja podían quedar en lista de espera y ofrecía una opción de "doble rol" para quien lleva y sigue. La maratón de salsa de Praga indicaba abiertamente su equilibrio de roles. Hagas lo que hagas, explica qué incluye cada pase y da la dirección de la sede, no solo la ciudad.
 
+Sea cual sea el formato, publica [un código de conducta que tu equipo pueda aplicar](/es/blog/codigo-de-conducta-y-punto-violeta-en-eventos-de-baile/).
+
 ## Si fotografías o grabas eventos
 
 El formato decide qué hay que contar y cuándo:
@@ -147,6 +150,8 @@ El formato decide qué hay que contar y cuándo:
 
 Ninguna de nuestras fuentes describe cómo se trabaja la fotografía en estos eventos. Nuestra recomendación: antes de empezar, lee la política de fotografía y vídeo de cada evento y pregunta a la organización si hay un equipo audiovisual oficial.
 
+Para ajustes de cámara y normas de pista, lee [cómo fotografiar baile social](/es/blog/como-fotografiar-baile-social-con-poca-luz/).
+
 ## Antes de reservar
 
 * Lee el horario, no solo el título: cuenta las horas de clase y las de baile social.
@@ -157,6 +162,8 @@ Ninguna de nuestras fuentes describe cómo se trabaja la fotografía en estos ev
 * Si vas a un encuentro, asegúrate de manejar el cabeceo. Si vas a una convención de WCS, comprueba en qué categorías de Jack and Jill puedes competir.
 
 *Última revisión: 25 de noviembre de 2026. Fechas, sedes y nombres de entradas cambian de una edición a otra; consulta siempre la página actual de la organización.*
+
+Cuando sepas qué formato es, mira [qué incluye cada pase](/es/blog/entradas-congreso-de-baile-full-pass-party-pass/).
 
 ## Fuentes
 

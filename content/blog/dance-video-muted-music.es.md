@@ -1,8 +1,9 @@
 ---
 title: "Por qué silencian tus vídeos de baile y qué puedes hacer"
+seoTitle: "Por qué silencian tu vídeo de baile"
 description: "Cómo funcionan las reclamaciones de música en YouTube, Instagram y TikTok, qué probar si te silencian un vídeo de baile y qué acordar antes de grabar."
 pubDate: "2026-12-06"
-updatedDate: "2026-12-06"
+updatedDate: "2026-12-23"
 slug: "por-que-silencian-tus-videos-de-baile"
 categories: ["Creativos", "Guías"]
 tags: ["video-de-baile", "derechos-de-autor", "videografos", "redes-sociales", "baile-social"]
@@ -74,11 +75,15 @@ Impugna solo si tienes claro que cuentas con los derechos o que la coincidencia 
 
 Tampoco la música en directo resuelve la duda. La grabación es nueva, pero las canciones pueden seguir siendo de quien las compuso.
 
+Sobre la toma en sí, mira [cómo fotografiar baile social](/es/blog/como-fotografiar-baile-social-con-poca-luz/).
+
 ## Si organizas o si bailas
 
 **Si organizas:** decide antes del evento qué quieres que consiga el vídeo resumen y dónde se publicará, y cuéntaselo a quien graba. Pedir la lista de temas a quien pincha ayuda a identificarlos, pero esa lista no es un permiso para publicarlos.
 
 **Si bailas:** que te silencien un clip no significa que quien lo grabó haya hecho nada raro. A veces basta con cambiar el audio o compartir el vídeo en privado con tu pareja de baile.
+
+Las normas de grabación encajan bien en el [código de conducta del evento](/es/blog/codigo-de-conducta-y-punto-violeta-en-eventos-de-baile/).
 
 ## Fuentes
 

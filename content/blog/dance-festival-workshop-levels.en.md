@@ -1,8 +1,9 @@
 ---
 title: "How to choose the right workshop level at a dance festival"
+seoTitle: "How to choose your dance workshop level"
 description: "Beginner, intermediate or advanced? How dance festivals define workshop levels, who decides yours, and how to pick a class you will enjoy and learn from."
 pubDate: "2026-12-17"
-updatedDate: "2026-12-17"
+updatedDate: "2026-12-23"
 slug: "choose-workshop-level-dance-festival"
 categories: ["Attendees", "Guides"]
 tags: ["dance-festivals", "workshops", "levels", "beginners", "social-dancing"]
@@ -28,6 +29,8 @@ A label is only a shorthand. The useful part is the description underneath, and 
 **Experience per workshop.** ImPulsTanz, a large contemporary dance festival in Vienna, uses five labels, from Open to Advanced Plus. Its levels describe the prior experience each individual workshop requires, so two "Intermediate" classes can ask for different things. The festival tells participants to read the workshop description carefully.
 
 The pattern is the same everywhere. Match yourself to the description, not to the word.
+
+Labels also vary with [the kind of event you attend](/blog/social-dance-event-formats-explained/).
 
 ## Who decides your level
 
@@ -60,6 +63,8 @@ When the page gives only a label, a short email is usually faster than guessing:
 - Which classes suit someone at my level who is new to this style?
 
 A clear answer also tells you how much thought went into the program.
+
+Before paying, confirm [which classes your pass covers](/blog/dance-festival-passes-explained/).
 
 ## A note on the evidence
 

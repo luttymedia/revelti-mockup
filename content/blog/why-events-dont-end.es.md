@@ -1,8 +1,9 @@
 ---
 title: "Por qué el evento no termina cuando la música se para"
+seoTitle: "Por qué el evento no acaba cuando para la música"
 description: "Organizadores, creativos y asistentes ponen toda su energía en un fin de semana, pero el lunes el impulso desaparece. Así es como las galerías conectadas cambian las reglas."
 pubDate: "2026-11-19"
-updatedDate: "2026-11-19"
+updatedDate: "2026-12-23"
 slug: "por-que-los-eventos-no-terminan"
 categories: ["Organizadores", "Cultura de Eventos"]
 tags: ["comunidad", "galerias", "entradas", "creativos"]
@@ -36,3 +37,5 @@ Cuando la venta de entradas, la comunicación con el público y las galerías of
 3. **Los organizadores mantienen viva la comunidad** mucho después de que se apaguen las luces, haciendo que cada próxima edición despegue con fuerza.
 
 Por eso estamos construyendo **Revelti**: para que la energía de cada festival, social y taller siga viva mucho después de la última canción.
+
+Una buena galería empieza por las fotos: mira [cómo fotografiar baile social](/es/blog/como-fotografiar-baile-social-con-poca-luz/) y [por qué silencian los vídeos de baile](/es/blog/por-que-silencian-tus-videos-de-baile/).

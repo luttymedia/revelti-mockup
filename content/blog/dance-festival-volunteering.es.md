@@ -1,8 +1,9 @@
 ---
 title: "Voluntariado en festivales de baile: qué preguntar antes de aceptar"
+seoTitle: "Voluntariado en festivales de baile: qué preguntar"
 description: "Qué revisar antes de trabajar a cambio de un pase en un festival de baile: horas, clases, comidas, seguro y las dudas legales que conviene conocer."
 pubDate: "2026-12-10"
-updatedDate: "2026-12-10"
+updatedDate: "2026-12-23"
 slug: "voluntariado-en-festivales-de-baile"
 categories: ["Asistentes", "Guías"]
 tags: ["festivales-de-baile", "voluntariado", "pases-de-festival", "baile-social", "organizacion-de-eventos"]
@@ -24,6 +25,8 @@ No hay un formato único. A veces son unas horas a cambio de la entrada y otras 
 En Suecia, la página del Stockholm Blues Fest de 2026 buscaba personas voluntarias a cambio de comidas, acceso a las fiestas y al menos la mitad de las clases, y avisaba de que el trabajo podía llegar a ocho horas diarias. En Inglaterra, el Bromyard Folk Festival ofrece un abono de fin de semana a quienes ayudan como *stewards* (personal de apoyo), con tareas que van desde la puerta hasta la limpieza.
 
 La etiqueta "voluntariado" dice poco sobre la carga real. Lee las condiciones.
+
+Para calcular cuánto vale el pase, compáralo con [lo que incluyen el full pass, el party pass y el pase de día](/es/blog/entradas-congreso-de-baile-full-pass-party-pass/).
 
 ## Qué preguntar antes de aceptar
 
@@ -58,9 +61,13 @@ Antes de publicar la convocatoria:
 4. **Cuida la experiencia.** Organiza turnos que permitan bailar y nombra a una persona que coordine.
 5. **Valora contratar.** Para algunos puestos, pagar es más sencillo y seguro que intercambiar.
 
+El voluntariado también debe conocer el [código de conducta y cómo avisar de un problema](/es/blog/codigo-de-conducta-y-punto-violeta-en-eventos-de-baile/).
+
 ## Si vas a bailar: ¿te compensa?
 
 Haz cuentas con calma. Compara lo que cuesta el pase con las horas de trabajo y las clases o fiestas que te perderás. Si vas sobre todo a aprender, un puesto con muchos turnos puede salirte caro. Si quieres conocer una escena nueva desde dentro, puede ser un fin de semana estupendo.
+
+Si las clases entran en el trato, mira [cómo elegir el nivel de los talleres](/es/blog/elegir-nivel-talleres-festival-de-baile/).
 
 ## Fuentes
 

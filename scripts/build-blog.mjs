@@ -226,6 +226,12 @@ function renderTemplate(template, vars) {
   });
 }
 
+// Google cuts titles at about 60 characters, so the brand is added only when it fits.
+function withBrand(title) {
+  const branded = `${title} | Revelti`;
+  return branded.length <= 60 ? branded : title;
+}
+
 function parseFilenameMeta(filename) {
   const withoutExt = filename.replace(/\.md$/i, '');
   const match = withoutExt.match(/^(.*)\.(en|es)$/i);
@@ -309,6 +315,7 @@ async function loadPosts() {
       lang,
       translationKey,
       title: String(data.title).trim(),
+      seoTitle: String(data.seoTitle || data.title).trim(),
       description: String(data.description).trim(),
       pubDate,
       updatedDate,
@@ -509,6 +516,32 @@ ${xmlItems}
   await fs.writeFile(path.join(ROOT_DIR, 'sitemap.xml'), xml, 'utf8');
 }
 
+// Render publishes the repo root, so hide internal pages and files there.
+// Never runs locally: it deletes source folders from the build checkout.
+async function prepareForPublishing() {
+  if (process.env.RENDER !== 'true') return;
+
+  const indexable = new Set(['index.html', 'privacy.html', 'privacy-es.html', 'terms.html', 'terms-es.html']);
+  const entries = await fs.readdir(ROOT_DIR, { withFileTypes: true });
+
+  for (const entry of entries) {
+    if (!entry.isFile()) continue;
+    const filePath = path.join(ROOT_DIR, entry.name);
+    if (entry.name.endsWith('.md')) {
+      await fs.rm(filePath);
+    } else if (entry.name.endsWith('.html') && !indexable.has(entry.name)) {
+      const html = await fs.readFile(filePath, 'utf8');
+      if (!/<meta[^>]+name=["']robots["']/i.test(html)) {
+        await fs.writeFile(filePath, html.replace(/<head[^>]*>/i, '$&\n  <meta name="robots" content="noindex, nofollow">'), 'utf8');
+      }
+    }
+  }
+
+  for (const dir of ['content', 'templates', 'scripts', 'docs', 'stitch_templates', '.agent']) {
+    await fs.rm(path.join(ROOT_DIR, dir), { recursive: true, force: true });
+  }
+}
+
 async function build() {
   const [indexTemplate, postTemplate, posts] = await Promise.all([
     fs.readFile(path.join(TEMPLATES_DIR, 'blog-index.html'), 'utf8'),
@@ -707,7 +740,7 @@ async function build() {
       const postHtml = renderTemplate(postTemplate, {
         lang,
         ui,
-        pageTitle: escapeHtml(`${post.title} | Revelti Blog`),
+        pageTitle: escapeHtml(withBrand(post.seoTitle)),
         ogTitle: escapeHtml(post.title),
         metaDescription: escapeHtml(post.description),
         canonicalUrl: escapeHtml(post.canonicalUrl),
@@ -762,6 +795,7 @@ async function build() {
   }
 
   await generateSitemap(postsByLang, pairsByKey);
+  await prepareForPublishing();
   console.log(
     `[build-blog] Generated ${postsByLang.en.length} EN and ${postsByLang.es.length} ES blog posts + sitemap.xml`
   );

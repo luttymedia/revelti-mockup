@@ -1,8 +1,9 @@
 ---
 title: "How to write a code of conduct for a dance event, and act on it"
+seoTitle: "Code of conduct for dance events: how to write one"
 description: "What to put in a dance event code of conduct, how people can report, how your team should respond and what Spain's purple points can teach organizers."
 pubDate: "2026-11-29"
-updatedDate: "2026-11-29"
+updatedDate: "2026-12-23"
 slug: "dance-event-code-of-conduct"
 categories: ["Organizers", "Guides"]
 tags: ["code-of-conduct", "safer-spaces", "consent", "dance-events", "organizers", "punto-violeta"]
@@ -78,6 +79,8 @@ Spain offers a useful model: the **Punto Violeta**, or purple point, a visible p
 
 A small weekly social may not manage a staffed point. It can still name one contact person per night, put a card by the entrance and agree where a private talk can happen. If you want a formal purple point in Spain, ask your town hall or regional equality service what applies to your event.
 
+Cameras are part of this too: our guide to [photographing social dancing](/blog/how-to-photograph-social-dancing/) covers asking and removal.
+
 ## Publish it where people will see it
 
 * Link it from the event page and the registration form, and ask attendees to confirm they have read it.
@@ -85,6 +88,8 @@ A small weekly social may not manage a staffed point. It can still name one cont
 * Post it at the sign-in desk, with a QR code to the reporting form. The open-source project calls the desk the best place.
 * Mention it from the microphone at the first party, briefly and without drama.
 * Review it after each edition: what was reported, what was unclear, what your team lacked.
+
+If volunteers staff your event, include the code in [what you agree with them before their first shift](/blog/volunteering-at-a-dance-festival/).
 
 ## If you dance or work at the event
 

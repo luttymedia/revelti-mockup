@@ -1,8 +1,9 @@
 ---
 title: "Why your dance video gets muted, and what you can do about it"
+seoTitle: "Why your dance video gets muted and what to do"
 description: "How automatic music claims work on YouTube, Instagram and TikTok, what to try when a dance video is muted or blocked, and what to agree before filming."
 pubDate: "2026-12-06"
-updatedDate: "2026-12-06"
+updatedDate: "2026-12-23"
 slug: "why-is-my-dance-video-muted"
 categories: ["Creatives", "Guides"]
 tags: ["dance-videography", "music-copyright", "videographers", "social-media", "social-dancing"]
@@ -78,11 +79,15 @@ The easiest claim to handle is the one you planned for.
 
 A live band does not remove the question. The recording is new, but the songs may still belong to their composers.
 
+For the shooting side, see [how to photograph social dancing](/blog/how-to-photograph-social-dancing/).
+
 ## If you organize or if you dance
 
 **Organizers:** decide before the event what your recap video needs to do and where it will go, and tell your videographer. Asking the DJ for a playlist helps identify the songs, but a playlist is not permission to publish them.
 
 **Dancers:** if your clip is muted, the filmer probably did nothing unusual. Replacing the audio or sharing the video privately with your partner may be enough.
+
+Filming rules fit naturally in [your event code of conduct](/blog/dance-event-code-of-conduct/).
 
 ## Sources
 

@@ -1,8 +1,9 @@
 ---
 title: "Full pass, party pass or day pass? How dance festival tickets work"
+seoTitle: "Dance festival passes: full, party or day pass?"
 description: "What a full pass, party pass, day pass, VIP pass or couple ticket usually includes at a salsa, bachata, swing or tango event, what is often extra, and what to check before you pay."
 pubDate: "2026-11-26"
-updatedDate: "2026-11-26"
+updatedDate: "2026-12-23"
 slug: "dance-festival-passes-explained"
 categories: ["Dance Events", "Guides"]
 tags: ["festival-passes", "full-pass", "party-pass", "tickets", "dance-congress", "dance-festival", "attendees"]
@@ -45,6 +46,8 @@ If the pass description doesn't list something, assume it isn't included and ask
 
 *A salsa workshop during the 2026 Montreux Jazz Festival. Photo: Quejaytee, CC BY-SA 4.0, via Wikimedia Commons.*
 
+If your pass includes classes, it helps to know [how to choose your workshop level](/blog/choose-workshop-level-dance-festival/). What "weekend" means also depends on [the type of event](/blog/social-dance-event-formats-explained/).
+
 ## Party pass: the evenings only
 
 A party pass gives you the evening program without the classes. It is usually much cheaper. On go&dance, the Elevation Bachata Congress in Belgrade (June 2026) listed a Full pass at 135 € and a Party Pass at 85 €.
@@ -74,7 +77,7 @@ Partner dances need people in both roles, so many organizers sell tickets by rol
 * **Barcelona Tango Marathon** (April 2026) offered a discount: "save €10 each if you register as a couple (leader-follower)".
 * **Herräng Dance Camp** puts people on a waiting list when a course "is not balanced between leaders and followers", and couples who register together "automatically skip the waiting list" as long as the course hasn't sold out.
 
-If you dance the role that is in shorter supply (often leading), you may get in faster. If you dance the more common role, registering with a partner can be the difference between a place and a waiting list. Our [companion guide for organizers](/blog/festival-pass-design-role-balance/) explains why events do this.
+If you dance the role that is in shorter supply (often leading), you may get in faster. If you dance the more common role, registering with a partner can be the difference between a place and a waiting list.
 
 ## Early bird, regular and late prices
 
@@ -101,7 +104,7 @@ Before you pay, look for three things: whether you get a refund if you cancel, w
 
 ## If you organize events
 
-Attendees compare passes in seconds. Say what each pass includes, list what costs extra (masterclasses, bootcamps, dinners, hotel packages), give the dates of each price step, and publish your refund and transfer rules next to the buy button. Our guide on [structuring passes and balancing leaders and followers](/blog/festival-pass-design-role-balance/) goes into more detail.
+Attendees compare passes in seconds. Say what each pass includes, list what costs extra (masterclasses, bootcamps, dinners, hotel packages), give the dates of each price step, and publish your refund and transfer rules next to the buy button. If you also take volunteers, read [what they are likely to ask about work-for-pass offers](/blog/volunteering-at-a-dance-festival/).
 
 ## If you photograph or film events
 
