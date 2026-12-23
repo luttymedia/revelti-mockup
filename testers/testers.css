@@ -1,35 +1,120 @@
-/* Tester pages: same colours and font as the landing page. */
-:root { --blue: #213c63; --orange: #f58220; --green: #2e7d32; --red: #c62828; --bg: #f8fafc; --surface: #fff; --text: #1e293b; --muted: #64748b; --border: rgba(33, 60, 99, 0.15); }
+/* Tester pages: Revelti brand colours, Nunito for text and Space Grotesk for numbers. */
+:root { --navy: #09294a; --blue: #213c63; --green: #2e7d32; --red: #c62828; --bg: #faf7f2; --sand: #f2ece1; --surface: #fff; --text: #1e1815; --muted: #645c54; --border: #ddd3c4; --control: #968b7e; }
+/* Each profile has its own colour, with white text on it: the brand manual's role colours, and the app's gray for promoters. "ink" is the version that reads well as text on white. */
+[data-role="attendee"] { --accent: #f58220; --ink: #a04600; --soft: #fef0e2; }
+[data-role="organizer"] { --accent: #213c63; --ink: #213c63; --soft: #e8eef6; }
+[data-role="creative"] { --accent: #7b2cbf; --ink: #7b2cbf; --soft: #f4eafb; }
+[data-role="promoter"] { --accent: #1f2937; --ink: #1f2937; --soft: #e9ebee; }
+
 * { box-sizing: border-box; margin: 0; padding: 0; }
-body { font-family: 'Nunito', sans-serif; background: var(--bg); color: var(--text); line-height: 1.5; }
-main, header { max-width: 680px; margin: 0 auto; padding: 0 16px; }
+[hidden] { display: none !important; }
+body { font-family: 'Nunito', sans-serif; background: var(--bg); color: var(--text); line-height: 1.5; overflow-wrap: break-word; }
+main, header { max-width: 792px; margin: 0 auto; padding: 0 16px; }
 header { padding-top: 20px; }
-header img { height: 32px; }
-h1 { font-size: 24px; color: var(--blue); margin: 12px 0; }
-a { color: var(--blue); }
-nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
-nav a { padding: 8px 14px; border: 1px solid var(--border); border-radius: 999px; background: var(--surface); text-decoration: none; font-weight: 700; font-size: 14px; }
-nav a[aria-current] { background: var(--blue); border-color: var(--blue); color: #fff; }
-.card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 16px; margin: 12px 0; }
-.card h2 { font-size: 17px; color: var(--blue); margin-bottom: 6px; }
-.card ul, .card ol { padding-left: 20px; }
-.card ol { margin-top: 6px; }
-.expect { color: var(--muted); font-size: 14px; margin-top: 6px; }
-.first { border-color: var(--orange); border-width: 2px; }
-.field { display: block; font-weight: 700; margin: 16px 0 4px; }
-input[type="text"], textarea { width: 100%; font: inherit; padding: 10px 12px; border: 1px solid var(--border); border-radius: 10px; background: var(--surface); }
-textarea { min-height: 64px; resize: vertical; margin-top: 10px; }
-.choices { display: flex; gap: 8px; margin-top: 12px; }
-.choices label { flex: 1; text-align: center; border: 1px solid var(--border); border-radius: 10px; padding: 10px 4px; font-weight: 700; font-size: 14px; cursor: pointer; }
-.choices input { position: absolute; opacity: 0; }
-.choices input:focus-visible + span { outline: 2px solid var(--orange); outline-offset: 4px; }
-.choices label:has(input[value="ok"]:checked) { background: var(--green); border-color: var(--green); color: #fff; }
-.choices label:has(input[value="ko"]:checked) { background: var(--red); border-color: var(--red); color: #fff; }
-.choices label:has(input[value="skip"]:checked) { background: var(--muted); border-color: var(--muted); color: #fff; }
-button { width: 100%; font: inherit; font-weight: 800; padding: 14px; margin: 16px 0 8px; border: 0; border-radius: 999px; background: var(--orange); color: #fff; cursor: pointer; }
-#result { text-align: center; margin-bottom: 40px; min-height: 24px; }
-.top { display: flex; justify-content: space-between; align-items: center; }
+main { padding-bottom: 56px; }
+h1, h2, h3 { line-height: 1.2; letter-spacing: -0.02em; font-weight: 800; }
+a { color: var(--ink); }
+svg { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+:focus-visible { outline: 3px solid var(--navy); outline-offset: 3px; }
+.number, .count { font-family: 'Space Grotesk', sans-serif; font-weight: 700; }
+
+.top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px; }
+.top img { height: 32px; }
 .languages { display: flex; gap: 4px; }
-.languages button { width: auto; margin: 0; padding: 6px 12px; font-size: 13px; background: var(--surface); color: var(--muted); border: 1px solid var(--border); }
-.languages button[aria-pressed="true"] { background: var(--blue); border-color: var(--blue); color: #fff; }
-button:disabled { opacity: 0.6; cursor: wait; }
+.languages button { min-width: 44px; min-height: 40px; font: inherit; font-size: 14px; font-weight: 700; background: var(--surface); color: var(--muted); border: 1px solid var(--border); border-radius: 10px; cursor: pointer; }
+.languages button[aria-pressed="true"] { background: var(--navy); border-color: var(--navy); color: #fff; }
+
+/* Profiles: four tabs. The open one joins the panel below it. */
+.roles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+.roles a { display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 60px; padding: 10px 6px; border: 2px solid var(--accent); border-radius: 14px; background: var(--surface); color: var(--ink); font-size: 17px; font-weight: 800; text-decoration: none; transition: background-color 0.15s; }
+.roles a:hover { background: var(--soft); }
+.roles a[aria-current] { background: var(--accent); color: #fff; }
+.roles svg { width: 26px; height: 26px; flex: none; }
+header .roles { align-items: end; }
+header .roles a { margin-bottom: 8px; }
+header .roles a[aria-current] { min-height: 78px; margin-bottom: -2px; padding-bottom: 14px; border-radius: 14px 14px 0 0; }
+
+.profile { border: 2px solid var(--accent); border-radius: 0 0 20px 20px; background: var(--surface); overflow: hidden; }
+.profile h1 { padding: 20px 24px; background: var(--accent); color: #fff; font-size: 32px; font-weight: 900; }
+.welcome { padding: 20px 24px 24px; }
+.welcome h2 { margin-bottom: 10px; font-size: 20px; color: var(--ink); }
+.welcome ul { padding-left: 20px; }
+.welcome li + li { margin-top: 6px; }
+.welcome li::marker { color: var(--accent); }
+
+.name { margin: 28px 0 0; }
+.field { display: block; margin-bottom: 8px; font-size: 18px; font-weight: 800; }
+input[type="text"], textarea { display: block; width: 100%; font: inherit; color: inherit; padding: 12px 14px; border: 1px solid var(--control); border-radius: 10px; background: var(--surface); }
+input[type="text"]:focus, textarea:focus { outline: 3px solid var(--ink); outline-offset: 0; border-color: var(--ink); }
+textarea { min-height: 64px; resize: vertical; }
+::placeholder { color: var(--muted); opacity: 1; }
+
+/* Sets: one card each, with how many of its tasks are answered. */
+.picker { margin-top: 40px; scroll-margin-top: 16px; }
+.picker h2 { margin-bottom: 14px; font-size: 26px; font-weight: 900; }
+.sets { display: grid; grid-template-columns: repeat(auto-fit, minmax(132px, 1fr)); gap: 10px; }
+.sets a { display: grid; grid-template-columns: 1fr auto; grid-template-rows: auto 1fr auto; gap: 6px; padding: 14px; border: 2px solid var(--accent); border-radius: 14px; background: var(--surface); color: var(--text); text-decoration: none; transition: background-color 0.15s; }
+.sets a:hover { background: var(--soft); }
+.sets .number { font-size: 28px; line-height: 1; color: var(--ink); }
+.sets .set-name { grid-row: 2; grid-column: 1 / -1; font-size: 17px; font-weight: 800; line-height: 1.25; }
+.sets .count { grid-row: 1; grid-column: 2; font-size: 14px; color: var(--muted); }
+.bar { grid-row: 3; grid-column: 1 / -1; height: 6px; margin-top: 6px; border-radius: 3px; background: var(--sand); overflow: hidden; }
+.bar span { display: block; width: 0; height: 100%; background: var(--accent); }
+.sets a[aria-current] { background: var(--accent); border-color: var(--accent); color: #fff; }
+.sets a[aria-current] :is(.number, .count) { color: inherit; }
+.sets a[aria-current] .bar { background: rgba(255, 255, 255, 0.4); }
+.sets a[aria-current] .bar span { background: #fff; }
+.sets a.done:not([aria-current]) .count { color: var(--green); }
+.sets a.done:not([aria-current]) .bar span { background: var(--green); }
+
+/* The open set: its tasks sit together in one tinted panel. */
+#report { margin-top: 20px; padding: 24px; border-radius: 20px; background: var(--soft); }
+.set-title { margin-bottom: 18px; font-size: 26px; font-weight: 900; color: var(--ink); }
+.card { padding: 20px; margin-bottom: 14px; border: 1px solid var(--border); border-radius: 14px; background: var(--surface); }
+.card > :is(h2, h3) { margin-bottom: 8px; font-size: 19px; color: var(--ink); }
+.card ol { margin-top: 8px; padding-left: 22px; }
+.card li + li { margin-top: 4px; }
+.first { border: 2px dashed var(--accent); }
+.expect { margin-top: 12px; padding: 10px 14px; border-radius: 10px; background: var(--bg); color: var(--muted); font-size: 15px; }
+.choices { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 16px 0 10px; }
+.choices label { position: relative; display: flex; align-items: center; justify-content: center; min-height: 48px; padding: 8px 6px; border: 1px solid var(--control); border-radius: 10px; font-size: 15px; font-weight: 700; line-height: 1.2; text-align: center; cursor: pointer; transition: background-color 0.15s; }
+.choices label:hover { background: var(--bg); }
+.choices input { position: absolute; opacity: 0; }
+.choices span { display: flex; align-items: center; gap: 6px; }
+.choices svg { width: 18px; height: 18px; flex: none; stroke-width: 2.5; }
+.choices label:has(input[value="ok"]) svg { color: var(--green); }
+.choices label:has(input[value="ko"]) svg { color: var(--red); }
+.choices label:has(input:focus-visible) { outline: 3px solid var(--navy); outline-offset: 2px; }
+.choices label:has(input:checked) { color: #fff; }
+.choices label:has(input:checked) svg { color: inherit; }
+.choices label:has(input[value="ok"]:checked) { background: var(--green); border-color: var(--green); }
+.choices label:has(input[value="ko"]:checked) { background: var(--red); border-color: var(--red); }
+.choices label:has(input[value="skip"]:checked) { background: var(--muted); border-color: var(--muted); }
+
+.finish { margin-top: 28px; }
+.finish button { width: 100%; min-height: 56px; margin-top: 16px; padding: 14px; border: 0; border-radius: 14px; background: var(--accent); color: #fff; font: inherit; font-size: 18px; font-weight: 800; cursor: pointer; }
+.finish button:hover { filter: brightness(1.08); }
+.finish button:disabled { opacity: 0.6; cursor: wait; }
+#result { font-weight: 700; text-align: center; }
+#result:not(:empty) { margin-top: 14px; }
+
+.more .roles { margin-top: 32px; }
+
+@media (max-width: 599px) {
+  .roles { gap: 6px; }
+  .roles a { flex-direction: column; gap: 4px; min-height: 68px; padding: 8px 2px; font-size: clamp(11px, 3.3vw, 15px); }
+  header .roles a[aria-current] { min-height: 82px; }
+  .profile h1 { padding: 16px 18px; font-size: 26px; }
+  .welcome { padding: 16px 18px 20px; }
+  /* Sets become full-width rows, so that none is hidden off screen. */
+  .sets { grid-template-columns: 1fr; gap: 8px; }
+  .sets a { grid-template-columns: 32px 1fr auto; grid-template-rows: auto auto; align-items: center; gap: 4px 6px; padding: 12px 14px; }
+  .sets .number { font-size: 24px; }
+  .sets .set-name { grid-row: 1; grid-column: 2; }
+  .sets .count { grid-column: 3; }
+  .bar { grid-row: 2; margin-top: 4px; }
+  #report { margin-inline: -16px; padding: 20px 16px 24px; border-radius: 0; }
+  .card { padding: 16px; }
+  .choices label { font-size: 14px; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }

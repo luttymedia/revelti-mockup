@@ -56,9 +56,28 @@
   document.documentElement.lang = lang;
   document.title = lang === 'es' ? `Revelti: Testing ${roleName}` : `Revelti: ${UI.heading}`;
 
+  // Decorative line icons; the words next to them carry the meaning.
+  const icon = (paths) => `<svg viewBox="0 0 24 24" aria-hidden="true">${paths}</svg>`;
+  const ICONS = {
+    attendee: icon('<path d="M3 7h18v3.5a1.5 1.5 0 0 0 0 3V17H3v-3.5a1.5 1.5 0 0 0 0-3z"/><path d="M14.5 7v2m0 2v2m0 2v2"/>'),
+    organizer: icon('<rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4m8-4v4m-7 8 2 2 4-4"/>'),
+    creative: icon('<path d="M4 7.5h3.5L9 5h6l1.5 2.5H20A1.5 1.5 0 0 1 21.5 9v9a1.5 1.5 0 0 1-1.5 1.5H4A1.5 1.5 0 0 1 2.5 18V9A1.5 1.5 0 0 1 4 7.5z"/><circle cx="12" cy="13" r="3.5"/>'),
+    promoter: icon('<path d="M4 10v4h3l10 5V5L7 10z"/><path d="M7.5 14.5 9 20h2.5l-1.3-4.2M20 10v4"/>'),
+    ok: icon('<path d="m5 12.5 4.5 4.5L19 7.5"/>'),
+    ko: icon('<path d="m6.5 6.5 11 11m0-11-11 11"/>'),
+    skip: icon('<path d="M6 12h12"/>'),
+  };
+  const manySets = SETS.length > 1;
+  // Each link carries its own role, which gives it that role's colours (testers.css).
   const roleLinks = Object.keys(ROLES)
-    .map((name) => `<a href="/testers/${name}/"${name === role ? ' aria-current="page"' : ''}>${ROLES[name]}</a>`)
+    .map((name) => `<a href="/testers/${name}/" data-role="${name}"${name === role ? ' aria-current="page"' : ''}>${ICONS[name]}<span>${ROLES[name]}</span></a>`)
     .join('');
+  // The set picker comes before the tasks and again after them, so finishing one set leads to the next.
+  const picker = (attributes) => `
+      <section class="picker" ${attributes}${manySets ? '' : ' hidden'}>
+        <h2>${UI.chooseSet}</h2>
+        <nav class="sets" aria-label="${UI.sets}"></nav>
+      </section>`;
   const languages = ['en', 'es']
     .map((code) => `<button type="button" data-lang="${code}" aria-pressed="${code === lang}">${code.toUpperCase()}</button>`)
     .join('');
@@ -70,24 +89,31 @@
         <img src="/images/reveltiLogo.png" alt="Revelti">
         <div class="languages" role="group" aria-label="${UI.language}">${languages}</div>
       </div>
-      <h1>${UI.heading}</h1>
-      <nav aria-label="${UI.roles}">${roleLinks}</nav>
+      <nav class="roles" aria-label="${UI.roles}">${roleLinks}</nav>
     </header>
     <main>
-      <section class="card"><h2>${UI.welcomeTitle}</h2><ul>${welcome}</ul></section>
-      <label class="field" for="name">${UI.name}</label>
-      <input type="text" id="name" autocomplete="name">
-      <div id="picker"${SETS.length > 1 ? '' : ' hidden'}>
-        <p class="field">${UI.chooseSet}</p>
-        <nav id="sets" aria-label="${UI.sets}"></nav>
+      <section class="profile">
+        <h1>${UI.heading}</h1>
+        <div class="welcome"><h2>${UI.welcomeTitle}</h2><ul>${welcome}</ul></div>
+      </section>
+      <div class="name">
+        <label class="field" for="name">${UI.name}</label>
+        <input type="text" id="name" autocomplete="name">
       </div>
+      ${picker('id="picker"')}
       <form id="report">
         <div id="tasks"></div>
-        <label class="field" for="general">${UI.general}</label>
-        <textarea id="general" name="general"></textarea>
-        <button type="submit">${UI.send}</button>
-        <p id="result" role="status"></p>
+        <div class="finish">
+          <label class="field" for="general">${UI.general}</label>
+          <textarea id="general" name="general"></textarea>
+          <button type="submit">${UI.send}</button>
+          <p id="result" role="status"></p>
+        </div>
       </form>
+      <div class="more">
+        ${picker('')}
+        <nav class="roles" aria-label="${UI.roles}">${roleLinks}</nav>
+      </div>
     </main>`);
   // Answers are saved as they are typed, so reloading in the other language keeps them.
   for (const button of document.querySelectorAll('[data-lang]')) {
@@ -108,24 +134,46 @@
     return node;
   };
 
-  SETS.forEach((item, i) => {
-    const link = el('a', { href: `?set=${i + 1}`, textContent: `${i + 1}. ${t(item.name)}` });
-    if (i + 1 === number) link.setAttribute('aria-current', 'page');
-    document.getElementById('sets').append(link);
+  // Tasks answered in each set, shown on the pickers. A task counts once it has a result or a note.
+  const progress = [];
+  const showProgress = () => progress.forEach(({ link, count, bar, tasks, prefix }) => {
+    const done = tasks.filter((task) => saved[`${prefix}-${task.id}`] || (saved[`${prefix}-${task.id}-note`] || '').trim()).length;
+    count.textContent = `${done}/${tasks.length}`;
+    bar.style.width = `${(done / tasks.length) * 100}%`;
+    link.classList.toggle('done', done === tasks.length);
   });
+  for (const nav of document.querySelectorAll('.sets')) {
+    SETS.forEach((item, i) => {
+      const count = el('span', { className: 'count' });
+      const bar = el('span');
+      // #picker: open the other set at its tasks, not at the welcome text again.
+      const link = el('a', { href: `?set=${i + 1}#picker` },
+        el('span', { className: 'number', textContent: `${i + 1}.` }), ' ',
+        el('span', { className: 'set-name', textContent: t(item.name) }), ' ',
+        count, el('span', { className: 'bar' }, bar));
+      if (i + 1 === number) link.setAttribute('aria-current', 'page');
+      nav.append(link);
+      progress.push({ link, count, bar, tasks: item.tasks, prefix: i + 1 });
+    });
+  }
+  showProgress();
+  if (manySets) {
+    document.getElementById('tasks').append(el('h2', { className: 'set-title' },
+      el('span', { className: 'number', textContent: `${number}.` }), ` ${t(set.name)}`));
+  }
 
   let step = 0;
   for (const task of set.tasks) {
     // Answers are kept per set, so the shared first step can be answered in each.
     const id = `${number}-${task.id}`;
     const card = el('section', { className: task.first ? 'card first' : 'card' });
-    card.append(el('h2', { textContent: task.first ? UI.before : `${UI.task} ${++step}` }), el('p', { innerHTML: t(task.text) }));
+    card.append(el(manySets ? 'h3' : 'h2', { textContent: task.first ? UI.before : `${UI.task} ${++step}` }), el('p', { innerHTML: t(task.text) }));
     if (task.steps) card.append(el('ol', {}, ...task.steps.map((item) => el('li', { textContent: t(item) }))));
     if (task.expect) card.append(el('p', { className: 'expect', textContent: t(task.expect) }));
     const choices = el('div', { className: 'choices' });
     for (const [value, label] of [['ok', 'OK'], ['ko', 'KO'], ['skip', UI.skip]]) {
       const radio = el('input', { type: 'radio', name: id, value, checked: saved[id] === value });
-      choices.append(el('label', {}, radio, el('span', { textContent: label })));
+      choices.append(el('label', {}, radio, el('span', { innerHTML: `${ICONS[value]}${label}` })));
     }
     const note = el('textarea', { name: `${id}-note`, placeholder: UI.notesHint, value: saved[`${id}-note`] || '' });
     note.setAttribute('aria-label', UI.notes);
@@ -154,10 +202,12 @@
     radio.checked = false;
     delete saved[radio.name];
     localStorage.setItem(key, JSON.stringify(saved));
+    showProgress();
   });
   form.addEventListener('input', () => {
     for (const [field, value] of new FormData(form)) saved[field] = value;
     localStorage.setItem(key, JSON.stringify(saved));
+    showProgress();
   });
 
   form.addEventListener('submit', async (event) => {
