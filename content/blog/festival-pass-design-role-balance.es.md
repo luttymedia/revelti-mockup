@@ -8,7 +8,7 @@ categories: ["Organizadores", "Guías"]
 tags: ["pases", "equilibrio-de-roles", "lideres-y-followers", "inscripcion", "entradas", "organizadores"]
 featuredImage: "/images/blog/festival-pass-design-role-balance-salsa-class.jpg"
 featuredImageAlt: "Un profesor de salsa con micrófono de diadema baila con una alumna en un taller de festival mientras otras parejas practican alrededor"
-draft: true
+draft: false
 ---
 
 Cualquiera que haya organizado un taller de bachata conoce la escena: la clase empieza, se forman las parejas y sobran cinco personas de un mismo rol. En un congreso de tres días, ese desajuste se nota en cada taller y en cada fiesta. Y buena parte de la solución está en algo que se decide meses antes: cómo vendes los pases.

@@ -8,7 +8,7 @@ categories: ["Organizers", "Guides"]
 tags: ["festival-passes", "role-balance", "leaders-and-followers", "registration", "ticketing", "organizers"]
 featuredImage: "/images/blog/festival-pass-design-role-balance-salsa-class.jpg"
 featuredImageAlt: "A salsa teacher wearing a headset microphone partners a student in a festival workshop while other couples practice around them"
-draft: true
+draft: false
 ---
 
 Your pass structure is the first thing most people read about your event, often before the line-up. It decides who comes, how much they pay and when, and, in partner dancing, whether there are enough leaders and followers once the music starts.
